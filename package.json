@@ -1,0 +1,12 @@
+{
+  "name": "2d-material-growth-lab",
+  "version": "1.0.0",
+  "description": "キメ — 写真を使わず、できる過程を計算して質感を育てる 2D ラボ",
+  "private": true,
+  "type": "module",
+  "license": "MPL-2.0",
+  "scripts": {
+    "start": "python3 -m http.server 8123",
+    "test": "node --test tests/*.test.js"
+  }
+}

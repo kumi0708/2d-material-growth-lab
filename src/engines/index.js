@@ -1,0 +1,13 @@
+import bark from './bark.js';
+import rock from './rock.js';
+import forest from './forest.js';
+import clover from './clover.js';
+import setts from './setts.js';
+import wood from './wood.js';
+import soil from './soil.js';
+import carpet from './carpet.js';
+import mural from './mural.js';
+import glass from './glass.js';
+export const ENGINES = [bark, rock, forest, clover, setts, wood, soil, carpet, mural, glass];
+export const byId = Object.fromEntries(ENGINES.map((e) => [e.id, e]));
+export const defaults = (e) => Object.fromEntries(e.params.map((p) => [p.id, p.def]));

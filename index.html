@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>キメ — 質感を育てる 2D ラボ</title>
+<meta name="description" content="写真も 3D モデルも使わず、樹皮・岩・落ち葉・石畳・絨毯などの質感を「できる過程」の計算で育てる 2D ラボ。">
+<meta property="og:title" content="キメ — 質感を育てる 2D ラボ">
+<meta property="og:description" content="樹皮は裂けて、葉は積もって、絨毯は 1 目ずつ。10 種の質感を過程から育てる。">
+<meta property="og:image" content="https://kumi0708.github.io/2d-material-growth-lab/docs/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c4c5c2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c4c5c2'/%3E%3Cpath d='M4 4h11v11H4z' fill='%23655444'/%3E%3Cpath d='M17 4h11v11H17z' fill='%235b8a2a'/%3E%3Cpath d='M4 17h11v11H4z' fill='%23b8342a'/%3E%3Cpath d='M17 17h11v11H17z' fill='%231f3f86'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="view" tabindex="0" aria-label="育っている素材"></canvas>
+  <div id="scale" aria-hidden="true"><i></i><span></span></div>
+  <p id="hint" role="status"></p>
+  <ul id="bands" hidden></ul>
+  <p id="fail" hidden></p>
+</main>
+<aside id="card">
+  <header>
+    <h1>キメ</h1>
+    <button id="lang" type="button"></button>
+  </header>
+  <p id="sub" data-t="sub"></p>
+  <nav id="shelf"></nav>
+  <section id="grow">
+    <div class="row"><h2 id="mname"></h2><output id="when"></output></div>
+    <div class="row time"><button id="play" type="button"></button><div id="ruler"><input id="time" type="range" min="0" max="1" step="0.001"></div></div>
+  </section>
+  <section><h3 data-t="steps"></h3><div id="steps"></div><p id="stepnote"></p></section>
+  <section><h3 data-t="look"></h3><div id="modes" class="seg"></div></section>
+  <section><h3 data-t="light"></h3><div class="pair"><div id="lamps" class="seg"></div><button id="rain" type="button" aria-pressed="false"></button></div></section>
+  <section><h3 data-t="recipe"></h3><div id="params"></div></section>
+  <section class="foot">
+    <div class="pair"><button id="reseed" type="button"></button><button id="fine" type="button" aria-pressed="false"></button></div>
+    <div class="pair"><button id="shot" type="button"></button><button id="maps" type="button"></button></div>
+    <p><span id="stat"></span> <a href="https://github.com/kumi0708/2d-material-growth-lab" data-t="src"></a></p>
+  </section>
+</aside>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

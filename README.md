@@ -6,6 +6,8 @@
 
 **遊ぶ: https://kumi0708.github.io/2d-material-growth-lab/**
 
+図を追って読みたい方は、[しくみを順に説明した記事](docs/note/README.md)をどうぞ。
+
 ![10 種の質感。左から樹皮、森の床、石畳、天井画、岩肌、絨毯、クローバー、木の板、ステンドグラス、踏める土](docs/images/hero.jpg)
 
 |樹皮が裂ける|葉が積もって朽ちる|クローバーが広がる|
@@ -231,7 +233,8 @@ src/core.js    乱数・ノイズ・距離・法線と遮蔽
 src/worker.js  別スレッドで育てる
 src/gl.js      光・影・雨・ガラスのシェーダー
 src/app.js     画面と操作
-tools/         README の撮影と動作確認
+docs/note/     しくみを説明した記事と図
+tools/         README と記事の画像づくり、動作確認
 ```
 
 ## ライセンス

@@ -6,6 +6,8 @@ Bark splits, leaves pile up and rot, a carpet is tied one knot at a time. This b
 
 **Play: https://kumi0708.github.io/2d-material-growth-lab/#lang=en**
 
+There is also an [illustrated walkthrough](docs/note/README.md) (in Japanese).
+
 ![Ten surfaces. From left: bark, forest floor, stone setts, painted ceiling, rock, carpet, clover, timber, stained glass, living ground](docs/images/hero.jpg)
 
 |Bark splits|Leaves fall and rot|Clover spreads|
@@ -231,7 +233,8 @@ src/core.js    random numbers, noise, distance, normals and occlusion
 src/worker.js  grows surfaces on a separate thread
 src/gl.js      shader for light, shadow, rain and glass
 src/app.js     screen and controls
-tools/         README images and checks
+docs/note/     illustrated article (Japanese) and its figures
+tools/         images for the README and article, and checks
 ```
 
 ## Licence
